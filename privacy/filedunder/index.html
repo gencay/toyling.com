@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Filed Under · Privacy policy · Toyling</title>
+  <meta name="description" content="What Filed Under keeps, where it keeps it, and what it never collects.">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;700;800&family=Pixelify+Sans:wght@500;600;700&display=swap">
+  <link rel="stylesheet" href="/css/site.css">
+  <meta name="color-scheme" content="light dark">
+  <script>
+    (function () {
+      /* Follow the device's light/dark setting, live. No persistent toggle on toyling.com (factory rule "Light and
+         dark on every web page"); an older pinned choice from the removed header toggle is forgotten. */
+      var root = document.documentElement;
+      var m = window.matchMedia ? window.matchMedia('(prefers-color-scheme: dark)') : null;
+      function set() { root.setAttribute('data-theme', m && m.matches ? 'night' : 'day'); }
+      set();
+      if (m) {
+        var changed = function () { set(); window.dispatchEvent(new Event('toyling-theme')); };
+        if (m.addEventListener) m.addEventListener('change', changed); else if (m.addListener) m.addListener(changed);
+      }
+      try { localStorage.removeItem('toyling-theme'); } catch (e) {}
+    })();
+  </script>
+  <style>
+    .policy { max-width: 46rem; margin: 0 auto; padding: 2.5rem 1.25rem 4rem; line-height: 1.65; }
+    .policy h1 { margin-bottom: 0.25rem; }
+    .policy .updated { opacity: 0.75; margin-top: 0; }
+    .policy h2 { margin-top: 2rem; }
+    .policy li { margin: 0.3rem 0; }
+  </style>
+</head>
+<body>
+  <main class="policy">
+    <h1>Filed Under privacy policy</h1>
+    <p class="updated">Last updated December 31, 2026. Applies to Filed Under for iPhone and iPad, test versions included.</p>
+
+    <h2>The short version</h2>
+    <p>The app keeps your game on your device. It has no accounts, no ads, no tracking and no analytics, and it does not
+      send your data to us or to anyone else.</p>
+
+    <h2>What the game keeps, and where</h2>
+    <p>It keeps your progress, settings and language in the app's own storage on your device, so you can go on where you stopped. If you back up
+      your device, Apple's backup can contain them too. We never see them.</p>
+
+    <h2>What the app does not do</h2>
+    <ul>
+      <li>It does not collect your name, e-mail, location, contacts, device identifiers or advertising identifier.</li>
+      <li>It has no analytics, crash reporting or ads. Playing needs no internet connection; only the link to this page
+        opens your browser.</li>
+      <li>It does not ask for any permission.</li>
+      <li>It sells nothing in this version.</li>
+    </ul>
+
+    <h2>Testing with TestFlight</h2>
+    <p>If you test the app through Apple's TestFlight, Apple gives us crash reports, basic usage such as the number of
+      sessions, and the feedback and screenshots you choose to send, together with your device model and system version, and your
+      name and e-mail address if you were invited by e-mail. We use them only to improve the game.
+      <a href="https://www.apple.com/legal/privacy/data/en/test-flight/">Apple explains it here</a>.</p>
+
+    <h2>Deleting your data</h2>
+    <p>Deleting the app deletes everything it kept.</p>
+
+    <h2>Children</h2>
+    <p>Filed Under is not directed at children under 13. The app collects no personal data from anyone.</p>
+
+    <h2>Changes</h2>
+    <p>If a later version adds purchases, ads or analytics, this page will say what each one collects before that version is
+      released, and the date above will change.</p>
+
+    <h2>Contact</h2>
+    <p>Questions about privacy: <a href="mailto:hello@toyling.com">hello@toyling.com</a></p>
+  </main>
+</body>
+</html>
